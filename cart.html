@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart Quantity</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+
+<section class="container">
+    <h1>Cart Quantity</h1>
+
+    <div class="buttons">
+        <button onclick="showQuantity()">Show Quantity</button>
+        <button onclick="addOne()">Add to Cart</button>
+        <button onclick="addTwo()">+2</button>
+        <button onclick="addThree()">+3</button>
+        <button onclick="resetCart()">Reset</button>
+    </div>
+</section>
+
+<script>
+    let quantity = 0;
+
+    function showQuantity() {
+        alert("Cart Quantity: " + quantity);
+    }
+
+    function addOne() {
+        quantity++;
+        showQuantity();
+    }
+
+    function addTwo() {
+        quantity += 2;
+        showQuantity();
+    }
+
+    function addThree() {
+        quantity += 3;
+        showQuantity();
+    }
+
+    function resetCart() {
+        quantity = 0;
+        showQuantity();
+    }
+</script>
+
+</body>
+</html>
+
